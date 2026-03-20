@@ -1,0 +1,11 @@
+
+# 🔗 STEP 10: Push to GitHub
+
+```bash
+git init
+git add .
+git commit -m "Initial commit: lncRNA pipeline"
+git branch -M main
+
+git remote add origin https://github.com/YOUR_USERNAME/lncRNA-prediction-pipeline.git
+git push -u origin main
